@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HonestSync — Inventory sync between Shopify and Etsy</title>
+  <meta name="description" content="HonestSync keeps stock quantities in sync between your Shopify store and Etsy shop. Full audit log, safety rails, and it never edits your data without asking." />
+  <style>
+    :root {
+      --bg: #fdfcf9;
+      --text: #1f2421;
+      --muted: #5c6660;
+      --accent: #0e7a5f;
+      --accent-soft: #e3f2ec;
+      --card: #ffffff;
+      --border: #e5e3dc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141816;
+        --text: #eceeeb;
+        --muted: #9aa59f;
+        --accent: #3fbf98;
+        --accent-soft: #1c2f28;
+        --card: #1b211e;
+        --border: #2a322e;
+      }
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 28px 0; display: flex; align-items: center; justify-content: space-between; }
+    .logo { font-weight: 700; font-size: 1.2rem; letter-spacing: -0.02em; }
+    .logo span { color: var(--accent); }
+    .hero { padding: 56px 0 40px; text-align: center; }
+    .badge {
+      display: inline-block; background: var(--accent-soft); color: var(--accent);
+      font-size: 0.8rem; font-weight: 600; padding: 4px 12px; border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.8rem); letter-spacing: -0.03em; line-height: 1.15; }
+    h1 em { font-style: normal; color: var(--accent); }
+    .sub { max-width: 560px; margin: 18px auto 0; color: var(--muted); font-size: 1.08rem; }
+    .cta {
+      display: inline-block; margin-top: 28px; background: var(--accent); color: #fff;
+      text-decoration: none; font-weight: 600; padding: 12px 26px; border-radius: 8px;
+    }
+    .cta:hover { opacity: 0.9; }
+    .cta-note { margin-top: 10px; font-size: 0.85rem; color: var(--muted); }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; padding: 40px 0; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px;
+    }
+    .card h3 { font-size: 1rem; margin-bottom: 8px; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .principle { padding: 32px 0 8px; }
+    .principle blockquote {
+      border-left: 3px solid var(--accent); padding: 8px 0 8px 20px;
+      font-size: 1.15rem; font-weight: 500;
+    }
+    .principle p { color: var(--muted); margin-top: 12px; font-size: 0.95rem; }
+    .pricing { text-align: center; padding: 48px 0; }
+    .pricing h2 { font-size: 1.4rem; margin-bottom: 8px; }
+    .price { font-size: 2.2rem; font-weight: 700; }
+    .price small { font-size: 1rem; font-weight: 400; color: var(--muted); }
+    .pricing p { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 32px; padding: 28px 0 40px;
+      font-size: 0.82rem; color: var(--muted);
+    }
+    footer a { color: var(--muted); }
+    .disclaimer { margin-top: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">Honest<span>Sync</span></div>
+      <a href="privacy.html" style="color: var(--muted); font-size: 0.9rem;">Privacy Policy</a>
+    </header>
+
+    <section class="hero">
+      <div class="badge">In development — launching soon</div>
+      <h1>Inventory sync between Shopify and Etsy that <em>never touches your data without asking</em></h1>
+      <p class="sub">
+        HonestSync keeps stock quantities in sync between your Shopify store and your Etsy shop,
+        so you never oversell — and never wonder what your sync app just did behind your back.
+      </p>
+      <a class="cta" href="mailto:cloudy.and.wind280595@gmail.com?subject=HonestSync%20waitlist">Join the waitlist</a>
+      <div class="cta-note">Early testers get 6 months free.</div>
+    </section>
+
+    <section class="features">
+      <div class="card">
+        <h3>You approve every link</h3>
+        <p>Products are matched by SKU with a preview. Nothing is linked or written until you review and approve it — no silent auto-matching.</p>
+      </div>
+      <div class="card">
+        <h3>Full audit log</h3>
+        <p>Every quantity change the app makes — or refuses to make — is recorded with the reason, and you can read it any time.</p>
+      </div>
+      <div class="card">
+        <h3>Safety rails &amp; quarantine</h3>
+        <p>When the two platforms disagree, HonestSync doesn't guess. Conflicting changes are quarantined and the app asks you to decide.</p>
+      </div>
+      <div class="card">
+        <h3>Honest timing</h3>
+        <p>Etsy's API has no webhooks, so "real-time" claims are marketing. We say it straight: Etsy changes reach Shopify in about 90 seconds.</p>
+      </div>
+    </section>
+
+    <section class="principle">
+      <blockquote>A sync app should be boring, transparent, and safe. Yours shouldn't surprise you.</blockquote>
+      <p>
+        HonestSync only syncs inventory quantities. It never edits your titles, prices, photos,
+        or descriptions. Two-way sync between one Shopify store and one Etsy shop, protected by
+        compare-and-swap writes and periodic reconciliation.
+      </p>
+    </section>
+
+    <section class="pricing">
+      <h2>Planned pricing</h2>
+      <div class="price">$15<small>/month flat</small></div>
+      <p>Unlimited items. No setup fee. 14-day free trial.</p>
+    </section>
+
+    <footer>
+      <div>© 2026 HonestSync · Contact: <a href="mailto:cloudy.and.wind280595@gmail.com">cloudy.and.wind280595@gmail.com</a> · <a href="privacy.html">Privacy Policy</a></div>
+      <div class="disclaimer">
+        The term "Etsy" is a trademark of Etsy, Inc. This application uses Etsy's API, but is not
+        endorsed or certified by Etsy. Shopify is a trademark of Shopify Inc. HonestSync is an
+        independent product and is not affiliated with, endorsed, or certified by Etsy, Inc. or Shopify Inc.
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

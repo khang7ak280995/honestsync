@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — HonestSync</title>
+  <style>
+    :root {
+      --bg: #fdfcf9; --text: #1f2421; --muted: #5c6660;
+      --accent: #0e7a5f; --border: #e5e3dc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141816; --text: #eceeeb; --muted: #9aa59f;
+        --accent: #3fbf98; --border: #2a322e;
+      }
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px 60px; }
+    header { padding: 28px 0 8px; }
+    .logo { font-weight: 700; font-size: 1.2rem; text-decoration: none; color: var(--text); }
+    .logo span { color: var(--accent); }
+    h1 { font-size: 1.8rem; margin: 28px 0 4px; letter-spacing: -0.02em; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+    p, li { color: var(--text); font-size: 0.97rem; }
+    ul { padding-left: 22px; margin: 8px 0; }
+    a { color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border); margin-top: 48px; padding-top: 24px;
+      font-size: 0.82rem; color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><a class="logo" href="index.html">Honest<span>Sync</span></a></header>
+
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated: July 16, 2026</div>
+
+    <p>
+      HonestSync ("the App", "we") is an inventory synchronization tool that keeps stock
+      quantities in sync between a merchant's Shopify store and Etsy shop. This policy explains
+      what data the App collects, why, and how it is handled. HonestSync is currently in
+      development; this policy applies to the App and to this website.
+    </p>
+
+    <h2>Data we collect</h2>
+    <ul>
+      <li><strong>Store and shop identifiers</strong> — your Shopify store domain and Etsy shop ID, used to associate your accounts with your HonestSync configuration.</li>
+      <li><strong>OAuth access tokens</strong> — tokens granted by you through Shopify's and Etsy's official OAuth flows. Tokens are encrypted at rest (AES-256-GCM) and used only to perform the synchronization you configured.</li>
+      <li><strong>Product and inventory data</strong> — listing IDs, variant IDs, SKUs, and stock quantities from both platforms, used to match products and keep quantities in sync. We store the minimum snapshot needed to detect changes and prevent conflicting writes.</li>
+      <li><strong>Account contact information</strong> — the email address you provide, used for sync alerts (e.g., quarantined conflicts) and support.</li>
+      <li><strong>Audit records</strong> — a log of every change the App made or declined to make, kept so that you can review the App's actions.</li>
+    </ul>
+
+    <h2>What we do NOT collect</h2>
+    <ul>
+      <li>We do not collect or store your customers' or buyers' personal data.</li>
+      <li>We do not read or store payment information.</li>
+      <li>We do not edit listing titles, prices, photos, or descriptions.</li>
+      <li>We do not scrape any Shopify or Etsy pages; all access is through official APIs with your authorization.</li>
+    </ul>
+
+    <h2>How we use data</h2>
+    <p>
+      Data is used solely to provide the synchronization service: matching products by SKU with
+      your approval, updating stock quantities, detecting conflicts, and alerting you. We do not
+      sell, rent, or share your data with third parties for marketing purposes.
+    </p>
+
+    <h2>Third-party services</h2>
+    <p>
+      The App communicates with the Shopify Admin API and the Etsy Open API v3 on your behalf,
+      subject to their respective terms and privacy policies. Data is hosted with reputable cloud
+      infrastructure providers. Error monitoring may process technical logs that do not include
+      your product data.
+    </p>
+
+    <h2>Data retention and deletion</h2>
+    <p>
+      Your data is retained while you use the App. If you uninstall the App or disconnect your
+      shop, associated tokens are revoked and your data is deleted within 30 days. You may request
+      earlier deletion at any time by contacting us. We honor Shopify's mandatory GDPR webhooks
+      (customer data requests, customer redaction, and shop redaction).
+    </p>
+
+    <h2>Your rights</h2>
+    <p>
+      Depending on your location, you may have the right to access, correct, export, or delete
+      your personal data, and to object to or restrict its processing. To exercise these rights,
+      contact us at the address below.
+    </p>
+
+    <h2>Cookies</h2>
+    <p>
+      This website does not use analytics or advertising cookies. The App itself uses only the
+      session mechanisms required by Shopify's embedded app framework.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      We may update this policy as the App evolves. Material changes will be announced to
+      registered users by email and reflected in the "Last updated" date above.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions or requests: <a href="mailto:cloudy.and.wind280595@gmail.com">cloudy.and.wind280595@gmail.com</a>
+    </p>
+
+    <footer>
+      The term "Etsy" is a trademark of Etsy, Inc. This application uses Etsy's API, but is not
+      endorsed or certified by Etsy. Shopify is a trademark of Shopify Inc. HonestSync is an
+      independent product and is not affiliated with, endorsed, or certified by Etsy, Inc. or Shopify Inc.
+    </footer>
+  </div>
+</body>
+</html>
